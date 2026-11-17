@@ -103,6 +103,7 @@
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
   @media (max-width: 760px) { .two { grid-template-columns: 1fr; } }
   dl.facts { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 10px 22px; }
+  @media (max-width: 560px) { dl.facts { grid-template-columns: 1fr; gap: 2px; } dl.facts dd { margin-bottom: 10px; } }
   dl.facts dt { color: var(--muted); font-size: 14px; }
   dl.facts dd { margin: 0; font-weight: 600; }
   p.body { color: var(--muted); margin: 0 0 14px; }
@@ -120,8 +121,8 @@
   <div class="wrap">
     <a class="brand" href="#">AFRO GROOVERS</a>
     <nav>
-      <a href="#association">L'association</a>
-      <a href="#activites">Activités</a>
+      <a href="#mission">Mission</a>
+      <a href="#activites">Programmes</a>
       <a href="#contact" class="cta">Contact</a>
     </nav>
   </div>
@@ -135,7 +136,7 @@
         <h1>Faire vibrer les cultures <em>afro</em> & diasporiques.</h1>
         <p class="lead">Afro Groovers organise des événements culturels et festifs autour des musiques afrobeats, afro-urbaines et diasporiques, et crée des espaces de rencontre entre artistes, créatifs, professionnels et passionnés.</p>
         <a class="btn" href="mailto:contact@afrogroovers.com">Nous écrire</a>
-        <a class="btn ghost" href="#association">Qui sommes-nous</a>
+        <a class="btn ghost" href="#mission">Notre mission</a>
       </div>
       <div class="logo-box">
         <img src="logo.png" alt="Logo AFRO GROOVERS" width="440" height="640">
@@ -143,44 +144,57 @@
     </div>
   </div>
 
-  <section id="association">
+  <section id="mission">
     <div class="wrap two">
       <div>
-        <h2>L'association</h2>
-        <p class="body">AFRO GROOVERS est une association à but non lucratif régie par la loi du 1er juillet 1901, déclarée à la sous-préfecture d'Antony le 10 juin 2026 et publiée au Journal officiel des associations le 23 juin 2026.</p>
-        <p class="body">Son objet : organiser, produire et promouvoir des événements et contenus culturels, artistiques et festifs valorisant les cultures africaines, afro-urbaines et diasporiques, tout en favorisant les rencontres, échanges et collaborations entre artistes, créatifs, professionnels et passionnés.</p>
+        <h2>Notre mission</h2>
+        <p class="body"><strong style="color:var(--cream)">AFRO GROOVERS a pour mission de promouvoir et de faire rayonner les musiques et cultures africaines, afro-urbaines et diasporiques.</strong> Pour cela, l'association organise, produit et promeut des événements et contenus culturels, artistiques et festifs, et favorise les rencontres, échanges et collaborations entre artistes, créatifs, professionnels et passionnés.</p>
+        <p class="body">Association à but non lucratif (loi 1901), déclarée à la sous-préfecture d'Antony le 10 juin 2026 et publiée au Journal officiel des associations le 23 juin 2026.</p>
       </div>
-      <div>
-        <dl class="facts">
-          <dt>Nom</dt><dd>AFRO GROOVERS</dd>
-          <dt>Forme</dt><dd>Association déclarée (loi 1901)</dd>
-          <dt>N° RNA</dt><dd>W921011980</dd>
-          <dt>SIREN</dt><dd>107 616 062</dd>
-          <dt>SIRET</dt><dd>107 616 062 00017</dd>
-          <dt>Siège social</dt><dd>10 cour du Sud, 92140 Clamart</dd>
-          <dt>Contact</dt><dd><a href="mailto:contact@afrogroovers.com">contact@afrogroovers.com</a></dd>
-        </dl>
+      <div lang="en">
+        <h2>Our mission</h2>
+        <p class="body"><strong style="color:var(--cream)">AFRO GROOVERS' mission is to promote and celebrate African, Afro-urban and diaspora music and cultures.</strong> To do so, the association organizes, produces and promotes cultural, artistic and festive events and content, and creates opportunities for artists, creatives, professionals and enthusiasts to meet, exchange and collaborate.</p>
+        <p class="body">AFRO GROOVERS is a French nonprofit association (loi 1901), registered with the Sous-préfecture d'Antony on 10 June 2026 and published in the Journal officiel des associations on 23 June 2026.</p>
       </div>
     </div>
   </section>
 
   <section id="activites">
     <div class="wrap">
-      <h2>Nos activités</h2>
+      <h2>Nos programmes · Our programs</h2>
       <div class="grid">
         <div class="card">
           <h3>Événements & soirées</h3>
           <p>Soirées, dîners, pique-niques, concerts, showcases et expériences immersives autour des sons afrobeats et afro-urbains.</p>
+          <p lang="en" style="margin-top:10px"><em>Cultural events: parties, dinners, picnics, concerts, showcases and immersive experiences around Afrobeats and Afro-urban music.</em></p>
         </div>
         <div class="card">
           <h3>Rencontres & réseau</h3>
           <p>Des moments pour connecter artistes, créatifs, professionnels et passionnés des cultures africaines et afro-descendantes.</p>
+          <p lang="en" style="margin-top:10px"><em>Community and networking: bringing together artists, creatives, professionals and enthusiasts of African and Afro-descendant cultures.</em></p>
         </div>
         <div class="card">
           <h3>Contenus créatifs</h3>
           <p>Création et diffusion de contenus audiovisuels, graphiques et numériques autour de nos événements et projets.</p>
+          <p lang="en" style="margin-top:10px"><em>Creative content: producing and sharing video, graphic and digital content about our events and projects.</em></p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section id="association">
+    <div class="wrap">
+      <h2>Informations officielles · Official details</h2>
+      <dl class="facts">
+        <dt>Nom légal · Legal name</dt><dd>AFRO GROOVERS</dd>
+        <dt>Forme · Legal form</dt><dd>Association déclarée loi 1901 (French nonprofit association)</dd>
+        <dt>N° RNA · Charity ID</dt><dd>W921011980</dd>
+        <dt>SIREN</dt><dd>107 616 062</dd>
+        <dt>Déclaration · Registered</dt><dd>10 juin 2026, Sous-préfecture d'Antony (Hauts-de-Seine)</dd>
+        <dt>Siège social · Registered address</dt><dd>10 cour du Sud, 92140 Clamart, France</dd>
+        <dt>Contact</dt><dd><a href="mailto:contact@afrogroovers.com">contact@afrogroovers.com</a></dd>
+        <dt>Site officiel · Official website</dt><dd>afrogroovers.com</dd>
+      </dl>
     </div>
   </section>
 
