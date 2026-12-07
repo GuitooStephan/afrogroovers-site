@@ -29,7 +29,7 @@ body {
   letter-spacing: .01em;
   text-wrap: balance;
 }
-.title--xl { font-size: clamp(88px, 17vw, 220px); }
+.title--xl { font-size: clamp(60px, 13vw, 190px); }
 .title--l  { font-size: clamp(64px, 10vw, 140px); }
 .title--m  { font-size: clamp(48px, 7vw, 88px); }
 .title--s  { font-size: clamp(40px, 5vw, 64px); text-shadow: 4px 4px 0 var(--coral); }
