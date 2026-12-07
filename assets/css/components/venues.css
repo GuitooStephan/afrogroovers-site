@@ -6,3 +6,4 @@
                font-family: var(--font-title); font-size: 34px; line-height: .9; color: var(--green); padding: 10px; }
 .venue__name { font-size: 22px; font-weight: 800; }
 .artist { font-family: var(--font-title); font-size: clamp(28px, 3.4vw, 40px); padding: 8px 24px; border: 3px solid var(--white); border-radius: 999px; }
+.venue__logo img { max-height: 76px; width: auto; max-width: 80%; }
