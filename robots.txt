@@ -1,0 +1,4 @@
+# Lets search engines read the whole site
+User-agent: *
+Allow: /
+Sitemap: https://afrogroovers.com/sitemap.xml
