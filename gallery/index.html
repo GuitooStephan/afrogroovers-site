@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galerie – AfroGroovers</title>
+  <meta name="description" content="Photos et vidéos des soirées AfroGroovers. Photos and videos from AfroGroovers nights.">
+  <meta property="og:title" content="Galerie – AfroGroovers">
+  <meta property="og:description" content="Photos et vidéos des soirées AfroGroovers. Photos and videos from AfroGroovers nights.">
+  <meta property="og:image" content="https://afrogroovers.com/assets/img/nights/crowd-poster-crop-1600.jpg">
+  <link rel="icon" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <!-- Fonts from Google Fonts (titles use Bebas Neue until Kenyan Coffee has a web licence) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Caveat:wght@700&amp;family=Fjalla+One&amp;family=League+Spartan:wght@400;600;800&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script type="module" src="../assets/js/main.js"></script>
+</head>
+<body>
+<a class="visually-hidden" href="#main"><span lang="fr">Aller au contenu</span><span lang="en">Skip to content</span></a>
+<!-- HEADER: transparent over the hero, solid green after (js/modules/header.js) -->
+<header class="site-header" data-solid>
+  <div class="container site-header__inner">
+    <a class="site-header__logo" href="../"><img src="../assets/img/brand/logo-yellow.png" alt="AfroGroovers – accueil / home" width="194" height="300"></a>
+    <nav class="nav" id="main-nav" aria-label="Menu">
+      <a class="nav__link" href="../gallery/" aria-current="page"><span lang="fr">Galerie</span><span lang="en">Gallery</span></a><a class="nav__link" href="../about/"><span lang="fr">À propos</span><span lang="en">About</span></a><a class="nav__link" href="../partners/"><span lang="fr">Partenaires</span><span lang="en">Partners</span></a><a class="nav__link" href="../contact/"><span lang="fr">Contact</span><span lang="en">Contact</span></a>
+      <a class="btn btn--yellow nav__cta" href="mailto:contact@afrogroovers.com?subject=Inscription%20newsletter&amp;body=Bonjour%2C%20je%20veux%20recevoir%20les%20prochaines%20dates%20AfroGroovers."><span lang="fr">Rejoindre la liste</span><span lang="en">Join the list</span></a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Langue / Language">
+        <button type="button" data-set-lang="fr" aria-pressed="true">FR</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn--yellow btn--small" href="mailto:contact@afrogroovers.com?subject=Inscription%20newsletter&amp;body=Bonjour%2C%20je%20veux%20recevoir%20les%20prochaines%20dates%20AfroGroovers."><span lang="fr">Rejoindre la liste</span><span lang="en">Join the list</span></a>
+      <button class="burger" type="button" aria-label="Menu" aria-controls="main-nav" aria-expanded="false">
+        <svg width="20" height="14" viewBox="0 0 20 14" aria-hidden="true"><path d="M1 1h18M1 7h18M1 13h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-hero">
+  <div class="container section-head">
+    <div><h1 class="title title--l"><span lang="fr">LE MUR</span><span lang="en">THE VIBE WALL</span></h1><p lang="fr" class="hand">toutes nos soirées, mélangées</p><p lang="en" class="hand">every night, all mixed together</p></div>
+    <div class="row" role="group" aria-label="Filtre / Filter">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true"><span lang="fr">Tout</span><span lang="en">All</span></button>
+      <button class="chip" type="button" data-filter="photo" aria-pressed="false">Photos</button>
+      <button class="chip" type="button" data-filter="video" aria-pressed="false"><span lang="fr">Vidéos</span><span lang="en">Videos</span></button>
+    </div>
+  </div>
+</section>
+<!-- VIBE WALL: add a photo = copy one <figure> and change the image paths (see README) -->
+<section class="section--tight">
+  <div class="container">
+    <div class="wall">
+      <figure class="wall__item" data-type="photo" data-full="../assets/img/posters/summer-last-dance-2026-09-04-1600.jpg"><button type="button" aria-label="Affiche Summer Last Dance, 4 sept. 2026"><img src="../assets/img/posters/summer-last-dance-2026-09-04-800.jpg" srcset="../assets/img/posters/summer-last-dance-2026-09-04-800.jpg 800w, ../assets/img/posters/summer-last-dance-2026-09-04-1600.jpg 1600w" sizes="(max-width: 600px) 50vw, 25vw" alt="Affiche Summer Last Dance, 4 sept. 2026" loading="lazy"></button></figure><figure class="wall__item" data-type="video" data-full="../assets/video/clips/clip-fdlm-1.mp4"><button type="button" aria-label="Groovers FDLM Rave – vidéo / video"><video data-clip muted loop playsinline preload="none" poster="../assets/video/clips/clip-fdlm-1.jpg" src="../assets/video/clips/clip-fdlm-1.mp4"></video></button><span class="wall__tag">▶ Groovers FDLM Rave</span></figure><figure class="wall__item" data-type="photo" data-full="../assets/img/sip-and-groove/dance-1-1600.jpg"><button type="button" aria-label="Sip &amp; Groove"><img src="../assets/img/sip-and-groove/dance-1-800.jpg" srcset="../assets/img/sip-and-groove/dance-1-800.jpg 800w, ../assets/img/sip-and-groove/dance-1-1600.jpg 1600w" sizes="(max-width: 600px) 50vw, 25vw" alt="Sip &amp; Groove" loading="lazy"></button></figure><figure class="wall__item" data-type="photo" data-full="../assets/img/outside/outside-4-1600.jpg"><button type="button" aria-label="AfroGroovers Outside"><img src="../assets/img/outside/outside-4-800.jpg" srcset="../assets/img/outside/outside-4-800.jpg 800w, ../assets/img/outside/outside-4-1600.jpg 1600w" sizes="(max-width: 600px) 50vw, 25vw" alt="AfroGroovers Outside" loading="lazy"></button></figure><figure class="wall__item" data-type="photo" data-full="../assets/img/fete-de-la-musique-2026/fdlm-1-1600.jpg"><button type="button" aria-label="Groovers FDLM Rave, 21 juin 2026"><img src="../assets/img/fete-de-la-musique-2026/fdlm-1-800.jpg" srcset="../assets/img/fete-de-la-musique-2026/fdlm-1-800.jpg 800w, ../assets/img/fete-de-la-musique-2026/fdlm-1-1600.jpg 1600w" sizes="(max-width: 600px) 50vw, 25vw" alt="Groovers FDLM Rave, 21 juin 2026" loading="lazy"></button></figure><figure class="wall__item" data-type="video" data-full="../assets/video/clips/clip-outside-1.mp4"><button type="button" aria-label="AfroGroovers Outside – vidéo / video"><video data-clip muted loop playsinline preload="none" poster="../assets/video/clips/clip-outside-1.jpg" src="../assets/video/clips/clip-outside-1.mp4"></video></button><span class="wall__tag">▶ AfroGroovers Outside</span></figure><figure class="wall__item" data-type="photo" data-full="../assets/img/nights/crowd-1-1600.jpg"><button type="button" aria-label="Une soirée AfroGroovers"><img src="../assets/img/nights/crowd-1-800.jpg" srcset="../assets/img/nights/crowd-1-800.jpg 800w, ../assets/img/nights/crowd-1-1600.jpg 1600w" sizes="(max-width: 600px) 50vw, 25vw" alt="Une soirée AfroGroovers" loading="lazy"></button></figure><figure class="wall__item" data-type="photo" data-full="../assets/img/posters/groovers-2000-2026-11-13-1600.jpg"><button type="button" aria-label="Affiche Groovers 2000, 13 nov. 2026"><img src="../assets/img/posters/groovers-2000-2026-11-13-800.jpg" srcset="../assets/img/posters/groovers-2000-2026-11-13-800.jpg 800w, ../assets/img/posters/groovers-2000-2026-11-13-1600.jpg 1600w" sizes="(max-width: 600px) 50vw, 25vw" alt="Affiche Groovers 2000, 13 nov. 2026" loading="lazy"></button></figure><figure class="wall__item" data-type="photo" data-full="../assets/img/sip-and-groove/dance-3-1600.jpg"><button type="button" aria-label="Sip &amp; Groove"><img src="../assets/img/sip-and-groove/dance-3-800.jpg" srcset="../assets/img/sip-and-groove/dance-3-800.jpg 800w, ../assets/img/sip-and-groove/dance-3-1600.jpg 1600w" sizes="(max-width: 600px) 50vw, 25vw" alt="Sip &amp; Groove" loading="lazy"></button></figure><figure class="wall__item" data-type="video" data-full="../assets/video/clips/clip-sipgroove-1.mp4"><button type="button" aria-label="Sip &amp; Groove – vidéo / video"><video data-clip muted loop playsinline preload="none" poster="../assets/video/clips/clip-sipgroove-1.jpg" src="../assets/video/clips/clip-sipgroove-1.mp4"></video></button><span class="wall__tag">▶ Sip &amp; Groove</span></figure><figure class="wall__item" data-type="photo" data-full="../assets/img/outside/outside-5-1600.jpg"><button type="button" aria-label="AfroGroovers Outside"><img src="../assets/img/outside/outside-5-800.jpg" srcset="../assets/img/outside/outside-5-800.jpg 800w, ../assets/img/outside/outside-5-1600.jpg 1600w" sizes="(max-width: 600px) 50vw, 25vw" alt="AfroGroovers Outside" loading="lazy"></button></figure><figure class="wall__item" data-type="photo" data-full="../assets/img/fete-de-la-musique-2026/fdlm-2-1600.jpg"><button type="button" aria-label="Groovers FDLM Rave"><img src="../assets/img/fete-de-la-musique-2026/fdlm-2-800.jpg" srcset="../assets/img/fete-de-la-musique-2026/fdlm-2-800.jpg 800w, ../assets/img/fete-de-la-musique-2026/fdlm-2-1600.jpg 1600w" sizes="(max-width: 600px) 50vw, 25vw" alt="Groovers FDLM Rave" loading="lazy"></button></figure><figure class="wall__item" data-type="photo" data-full="../assets/img/sip-and-groove/smile-1600.jpg"><button type="button" aria-label="Sip &amp; Groove"><img src="../assets/img/sip-and-groove/smile-800.jpg" srcset="../assets/img/sip-and-groove/smile-800.jpg 800w, ../assets/img/sip-and-groove/smile-1600.jpg 1600w" sizes="(max-width: 600px) 50vw, 25vw" alt="Sip &amp; Groove" loading="lazy"></button></figure><figure class="wall__item" data-type="video" data-full="../assets/video/clips/clip-outside-2.mp4"><button type="button" aria-label="AfroGroovers Outside – vidéo / video"><video data-clip muted loop playsinline preload="none" poster="../assets/video/clips/clip-outside-2.jpg" src="../assets/video/clips/clip-outside-2.mp4"></video></button><span class="wall__tag">▶ AfroGroovers Outside</span></figure><figure class="wall__item" data-type="photo" data-full="../assets/img/outside/outside-2-1600.jpg"><button type="button" aria-label="AfroGroovers Outside"><img src="../assets/img/outside/outside-2-800.jpg" srcset="../assets/img/outside/outside-2-800.jpg 800w, ../assets/img/outside/outside-2-1600.jpg 1600w" sizes="(max-width: 600px) 50vw, 25vw" alt="AfroGroovers Outside" loading="lazy"></button></figure><figure class="wall__item" data-type="photo" data-full="../assets/img/posters/groovers-2026-08-07-1600.jpg"><button type="button" aria-label="Affiche Groovers, 7 août 2026"><img src="../assets/img/posters/groovers-2026-08-07-800.jpg" srcset="../assets/img/posters/groovers-2026-08-07-800.jpg 800w, ../assets/img/posters/groovers-2026-08-07-1600.jpg 1600w" sizes="(max-width: 600px) 50vw, 25vw" alt="Affiche Groovers, 7 août 2026" loading="lazy"></button></figure><figure class="wall__item" data-type="photo" data-full="../assets/img/nights/crowd-2-1600.jpg"><button type="button" aria-label="Une soirée AfroGroovers"><img src="../assets/img/nights/crowd-2-800.jpg" srcset="../assets/img/nights/crowd-2-800.jpg 800w, ../assets/img/nights/crowd-2-1600.jpg 1600w" sizes="(max-width: 600px) 50vw, 25vw" alt="Une soirée AfroGroovers" loading="lazy"></button></figure><figure class="wall__item" data-type="photo" data-full="../assets/img/fete-de-la-musique-2026/fdlm-3-1600.jpg"><button type="button" aria-label="Groovers FDLM Rave"><img src="../assets/img/fete-de-la-musique-2026/fdlm-3-800.jpg" srcset="../assets/img/fete-de-la-musique-2026/fdlm-3-800.jpg 800w, ../assets/img/fete-de-la-musique-2026/fdlm-3-1600.jpg 1600w" sizes="(max-width: 600px) 50vw, 25vw" alt="Groovers FDLM Rave" loading="lazy"></button></figure><figure class="wall__item" data-type="video" data-full="../assets/video/clips/clip-fdlm-2.mp4"><button type="button" aria-label="Groovers FDLM Rave – vidéo / video"><video data-clip muted loop playsinline preload="none" poster="../assets/video/clips/clip-fdlm-2.jpg" src="../assets/video/clips/clip-fdlm-2.mp4"></video></button><span class="wall__tag">▶ Groovers FDLM Rave</span></figure><figure class="wall__item" data-type="photo" data-full="../assets/img/outside/outside-1-1600.jpg"><button type="button" aria-label="AfroGroovers Outside"><img src="../assets/img/outside/outside-1-800.jpg" srcset="../assets/img/outside/outside-1-800.jpg 800w, ../assets/img/outside/outside-1-1600.jpg 1600w" sizes="(max-width: 600px) 50vw, 25vw" alt="AfroGroovers Outside" loading="lazy"></button></figure><figure class="wall__item" data-type="photo" data-full="../assets/img/sip-and-groove/dance-4-1600.jpg"><button type="button" aria-label="Sip &amp; Groove"><img src="../assets/img/sip-and-groove/dance-4-800.jpg" srcset="../assets/img/sip-and-groove/dance-4-800.jpg 800w, ../assets/img/sip-and-groove/dance-4-1600.jpg 1600w" sizes="(max-width: 600px) 50vw, 25vw" alt="Sip &amp; Groove" loading="lazy"></button></figure><figure class="wall__item" data-type="photo" data-full="../assets/img/outside/outside-3-1600.jpg"><button type="button" aria-label="AfroGroovers Outside"><img src="../assets/img/outside/outside-3-800.jpg" srcset="../assets/img/outside/outside-3-800.jpg 800w, ../assets/img/outside/outside-3-1600.jpg 1600w" sizes="(max-width: 600px) 50vw, 25vw" alt="AfroGroovers Outside" loading="lazy"></button></figure>
+    </div>
+    <div class="row row--center mt-m"><button class="btn btn--outline" type="button" data-load-more><span lang="fr">Voir plus</span><span lang="en">Load more</span></button></div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="cta-box cta-box--yellow">
+      <div><h2><span lang="fr">VOUS Y ÉTIEZ ?</span><span lang="en">WERE YOU THERE?</span></h2><p class="mt-s"><span lang="fr">Retrouvez vos photos dans les albums complets, et taguez-nous @afrogroovers.</span><span lang="en">Find your photos in the full albums, and tag us @afrogroovers.</span></p></div>
+      <div class="row"><a class="btn btn--dark" href="https://afrogroovers.pic-time.com/client/afrogroovers/gallery"><span lang="fr">Albums sur Pic-Time</span><span lang="en">Full albums on Pic-Time</span></a><a class="btn btn--outline-dark" href="https://www.instagram.com/afrogroovers/">Instagram</a></div>
+    </div>
+  </div>
+</section>
+<!-- Full-screen viewer (js/modules/gallery.js) -->
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Photo">
+  <div class="lightbox__stage"></div>
+  <button class="lightbox__btn lightbox__close" type="button" aria-label="Fermer / Close">×</button>
+  <button class="lightbox__btn lightbox__prev" type="button" aria-label="Précédent / Previous">‹</button>
+  <button class="lightbox__btn lightbox__next" type="button" aria-label="Suivant / Next">›</button>
+</div>
+
+</main>
+<!-- FOOTER: keep the official details (RNA…) – Google for Nonprofits checks them -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="site-footer__col"><img src="../assets/img/brand/logo-yellow.png" alt="AfroGroovers" width="194" height="300"><span class="hand hand--footer">good times, every month</span></div>
+    <div class="site-footer__col"><p class="label">Menu</p><a href="../gallery/"><span lang="fr">Galerie</span><span lang="en">Gallery</span></a><a href="../about/"><span lang="fr">À propos</span><span lang="en">About</span></a><a href="../partners/"><span lang="fr">Partenaires</span><span lang="en">Partners</span></a><a href="../contact/"><span lang="fr">Contact</span><span lang="en">Contact</span></a></div>
+    <div class="site-footer__col"><p class="label"><span lang="fr">Suivez-nous</span><span lang="en">Follow us</span></p><a href="https://www.instagram.com/afrogroovers/">Instagram @afrogroovers</a><a href="https://www.tiktok.com/@afrogroovers">TikTok @afrogroovers</a><a href="https://shotgun.live/fr/venues/afrogroovers">Shotgun</a></div>
+    <div class="site-footer__col"><p class="label">Contact</p><a href="mailto:contact@afrogroovers.com">contact@afrogroovers.com</a><a href="mailto:booking@afrogroovers.com">booking@afrogroovers.com</a></div>
+  </div>
+  <div class="container site-footer__legal">AFRO GROOVERS · <span lang="fr">Association loi 1901</span><span lang="en">Nonprofit association (loi 1901)</span> · RNA W921011980 · SIREN 107 616 062 · 10 cour du Sud, 92140 Clamart · <a href="../mentions-legales/"><span lang="fr">Mentions légales</span><span lang="en">Legal notice</span></a> · © 2026</div>
+</footer>
+
+</body>
+</html>

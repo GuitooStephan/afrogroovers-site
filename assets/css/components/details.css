@@ -1,0 +1,14 @@
+/* OFFICIAL DETAILS + FAQ */
+.facts { background: var(--white); color: var(--dark); border-radius: var(--radius); padding: clamp(24px, 4vw, 44px); box-shadow: 8px 8px 0 var(--coral); }
+.facts h2 { font-family: var(--font-title); font-size: clamp(36px, 4.5vw, 56px); line-height: .95; color: var(--green); margin-bottom: 16px; }
+.facts dl { display: grid; grid-template-columns: 240px minmax(0, 1fr); }
+.facts dt, .facts dd { padding: 12px 0; border-top: 1px solid #d9d9cf; }
+.facts dt { font-weight: 800; }
+@media (max-width: 600px) { .facts dl { grid-template-columns: minmax(0, 1fr); } .facts dd { border-top: 0; padding-top: 0; } }
+
+.faq details { background: rgba(30,33,43,.45); border-radius: 18px; padding: 16px 20px; }
+.faq summary { font-weight: 800; cursor: pointer; min-height: 28px; }
+.faq details p { margin-top: 10px; }
+.faq details + details { margin-top: 12px; }
+
+.legal h2 { font-family: var(--font-title); color: var(--yellow); font-size: 36px; margin: 28px 0 8px; }

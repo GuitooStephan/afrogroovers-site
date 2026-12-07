@@ -1,0 +1,50 @@
+/* =========================================================
+   CARDS – events ("Coming up", "Last time"), kinds of nights,
+   contact cards, partner paths.
+   ========================================================= */
+
+/* Coming up: big yellow card with a tilted date ticket (from direction C) */
+.event-next { background: var(--yellow); color: var(--dark); border-radius: var(--radius); padding: clamp(22px, 3vw, 36px);
+              display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: clamp(20px, 3vw, 32px); align-items: center; box-shadow: 8px 8px 0 var(--coral); }
+.event-next__date { background: var(--white); border-radius: 22px; padding: 20px 10px; text-align: center; transform: rotate(-4deg); box-shadow: 0 0 0 3px var(--dark); }
+.event-next__day { font-family: var(--font-title); font-size: 120px; line-height: .85; color: var(--green); }
+.event-next__title { font-family: var(--font-title); font-size: clamp(34px, 4.6vw, 60px); line-height: .9; overflow-wrap: anywhere; }
+.badge { align-self: flex-start; display: inline-block; padding: 6px 12px; border-radius: 999px; border: 2px solid currentColor; }
+.countdown { font-family: var(--font-label); letter-spacing: .08em; }
+
+/* Last time: outlined card */
+.event-last { border: 3px solid var(--white); border-radius: var(--radius); padding: 18px; display: flex; flex-direction: column; gap: 10px; background: rgba(30,33,43,.35); }
+.event-last img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 30%; border-radius: 18px; }
+
+/* Kinds of nights: yellow outline, poster style */
+.night { border: 3px solid var(--yellow); border-radius: var(--radius-s); padding: 26px; display: flex; flex-direction: column; gap: 8px; }
+.night__name { font-family: var(--font-title); font-size: 44px; line-height: 1; color: var(--yellow); }
+
+/* Coloured cards (contact page) */
+.color-card { border-radius: var(--radius); padding: 32px; display: flex; flex-direction: column; gap: 14px; color: var(--dark); box-shadow: 8px 8px 0 var(--dark); }
+.color-card h2 { font-family: var(--font-title); font-size: 48px; line-height: .9; }
+.color-card .btn { margin-top: auto; align-self: flex-start; }
+.color-card--yellow { background: var(--yellow); }
+.color-card--white { background: var(--white); }
+.color-card--coral { background: var(--coral); }
+
+/* Partner paths */
+.path { border: 3px solid var(--yellow); border-radius: var(--radius); padding: 30px; display: flex; flex-direction: column; gap: 12px; }
+.path h3 { font-family: var(--font-title); font-size: 44px; line-height: .95; color: var(--yellow); }
+.path .text-link { margin-top: auto; }
+
+/* Dark call-to-action box */
+.cta-box { background: var(--dark); border-radius: var(--radius-s); padding: clamp(26px, 4vw, 44px); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; box-shadow: 8px 8px 0 var(--yellow); }
+.cta-box--yellow { background: var(--yellow); color: var(--dark); border-radius: var(--radius); box-shadow: 8px 8px 0 var(--coral); }
+.cta-box--yellow h2 { font-family: var(--font-title); font-size: clamp(44px, 5vw, 64px); line-height: .9; }
+
+/* Photo with a flat shadow */
+.framed { width: 100%; border-radius: var(--radius); object-fit: cover; box-shadow: 10px 10px 0 var(--yellow); }
+.framed--coral { box-shadow: 10px 10px 0 var(--coral); }
+
+@media (max-width: 700px) {
+  .event-next { grid-template-columns: minmax(0, 1fr); }
+  .event-next__date { justify-self: start; padding: 12px 18px; }
+  .event-next__day { font-size: 80px; }
+  .color-card, .path { padding: 22px; }
+}

@@ -1,220 +1,145 @@
-<!doctype html>
-<html lang="fr">
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Afro Groovers – Association loi 1901 · Événements afrobeats & cultures diasporiques</title>
-<meta name="description" content="AFRO GROOVERS est une association loi 1901 (RNA W921011980) basée à Clamart qui organise des événements culturels et festifs autour des musiques et cultures afrobeats, afro-urbaines et diasporiques.">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:title" content="Afro Groovers – Association loi 1901">
-<meta property="og:description" content="Événements culturels et festifs autour des musiques et cultures afrobeats, afro-urbaines et diasporiques.">
-<meta property="og:image" content="https://afrogroovers.com/icon-512.png">
-<meta property="og:url" content="https://afrogroovers.com/">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "NGO",
-  "name": "AFRO GROOVERS",
-  "url": "https://afrogroovers.com/",
-  "logo": "https://afrogroovers.com/icon-512.png",
-  "email": "contact@afrogroovers.com",
-  "nonprofitStatus": "Association loi 1901",
-  "identifier": [
-    {"@type": "PropertyValue", "propertyID": "RNA", "value": "W921011980"},
-    {"@type": "PropertyValue", "propertyID": "SIREN", "value": "107616062"}
-  ],
-  "foundingDate": "2026-05-20",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "10 cour du Sud",
-    "postalCode": "92140",
-    "addressLocality": "Clamart",
-    "addressCountry": "FR"
-  }
-}
-</script>
-<style>
-  :root {
-    --black: #070607;
-    --ink: #120f11;
-    --yellow: #fbb02d;
-    --cream: #f6efe2;
-    --muted: #b9b0a3;
-    --line: rgba(251,176,45,.28);
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--black);
-    color: var(--cream);
-    font-family: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
-  a { color: var(--yellow); }
-  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
-
-  header.top {
-    position: sticky; top: 0; z-index: 10;
-    background: rgba(7,6,7,.88);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--line);
-  }
-  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
-  .brand { font-family: "Archivo Black", "Archivo", sans-serif; letter-spacing: .06em; color: var(--yellow); text-decoration: none; font-size: 18px; }
-  nav a { color: var(--cream); text-decoration: none; margin-left: 22px; font-size: 15px; }
-  nav a:hover { color: var(--yellow); }
-  @media (max-width: 560px) { nav a:not(.cta) { display: none; } }
-
-  .hero { padding: 72px 0 64px; border-bottom: 1px solid var(--line); }
-  .hero .wrap { display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
-  .eyebrow { text-transform: uppercase; letter-spacing: .18em; font-size: 12px; color: var(--yellow); margin: 0 0 18px; }
-  h1 {
-    font-family: "Archivo Black", "Archivo", sans-serif;
-    font-size: clamp(38px, 6vw, 68px);
-    line-height: 1.02; margin: 0 0 22px; letter-spacing: -.01em;
-  }
-  h1 em { font-style: normal; color: var(--yellow); }
-  .lead { font-size: 19px; color: var(--muted); max-width: 34em; margin: 0 0 30px; }
-  .btn {
-    display: inline-block; background: var(--yellow); color: var(--black);
-    font-weight: 700; text-decoration: none; padding: 13px 22px; border-radius: 6px;
-  }
-  .btn.ghost { background: transparent; color: var(--yellow); border: 1px solid var(--yellow); margin-left: 10px; }
-  .logo-box { display: flex; justify-content: center; }
-  .logo-box img { width: 100%; max-width: 320px; height: auto; }
-  @media (max-width: 760px) {
-    .hero .wrap { grid-template-columns: 1fr; }
-    .logo-box { order: -1; }
-    .logo-box img { max-width: 200px; }
-    .btn.ghost { margin: 12px 0 0; }
-  }
-
-  section { padding: 64px 0; border-bottom: 1px solid var(--line); }
-  h2 { font-family: "Archivo Black", "Archivo", sans-serif; font-size: 30px; margin: 0 0 24px; color: var(--yellow); }
-  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
-  .card { background: var(--ink); border: 1px solid var(--line); border-radius: 10px; padding: 22px; }
-  .card h3 { margin: 0 0 8px; font-size: 18px; }
-  .card p { margin: 0; color: var(--muted); font-size: 15px; }
-
-  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
-  @media (max-width: 760px) { .two { grid-template-columns: 1fr; } }
-  dl.facts { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 10px 22px; }
-  @media (max-width: 560px) { dl.facts { grid-template-columns: 1fr; gap: 2px; } dl.facts dd { margin-bottom: 10px; } }
-  dl.facts dt { color: var(--muted); font-size: 14px; }
-  dl.facts dd { margin: 0; font-weight: 600; }
-  p.body { color: var(--muted); margin: 0 0 14px; }
-
-  .contact-mail { font-size: clamp(22px, 4vw, 34px); font-weight: 800; word-break: break-all; }
-
-  footer { padding: 36px 0 48px; color: var(--muted); font-size: 13px; }
-  footer h4 { color: var(--cream); font-size: 14px; margin: 0 0 8px; }
-  footer p { margin: 0 0 6px; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AfroGroovers – Afro nights in Paris</title>
+  <meta name="description" content="Soirées Afrobeats, amapiano et coupé-décalé à Paris, tous les mois. Afrobeats, amapiano and coupé-décalé nights in Paris, every month.">
+  <meta property="og:title" content="AfroGroovers – Afro nights in Paris">
+  <meta property="og:description" content="Soirées Afrobeats, amapiano et coupé-décalé à Paris, tous les mois. Afrobeats, amapiano and coupé-décalé nights in Paris, every month.">
+  <meta property="og:image" content="https://afrogroovers.com/assets/img/nights/crowd-poster-crop-1600.jpg">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <!-- Fonts from Google Fonts (titles use Bebas Neue until Kenyan Coffee has a web licence) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Caveat:wght@700&amp;family=Fjalla+One&amp;family=League+Spartan:wght@400;600;800&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script type="module" src="assets/js/main.js"></script>
 </head>
 <body>
-
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#">AFRO GROOVERS</a>
-    <nav>
-      <a href="#mission">Mission</a>
-      <a href="#activites">Programmes</a>
-      <a href="#contact" class="cta">Contact</a>
+<a class="visually-hidden" href="#main"><span lang="fr">Aller au contenu</span><span lang="en">Skip to content</span></a>
+<!-- HEADER: transparent over the hero, solid green after (js/modules/header.js) -->
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-header__logo" href="./"><img src="assets/img/brand/logo-yellow.png" alt="AfroGroovers – accueil / home" width="194" height="300"></a>
+    <nav class="nav" id="main-nav" aria-label="Menu">
+      <a class="nav__link" href="gallery/"><span lang="fr">Galerie</span><span lang="en">Gallery</span></a><a class="nav__link" href="about/"><span lang="fr">À propos</span><span lang="en">About</span></a><a class="nav__link" href="partners/"><span lang="fr">Partenaires</span><span lang="en">Partners</span></a><a class="nav__link" href="contact/"><span lang="fr">Contact</span><span lang="en">Contact</span></a>
+      <a class="btn btn--yellow nav__cta" href="mailto:contact@afrogroovers.com?subject=Inscription%20newsletter&amp;body=Bonjour%2C%20je%20veux%20recevoir%20les%20prochaines%20dates%20AfroGroovers."><span lang="fr">Rejoindre la liste</span><span lang="en">Join the list</span></a>
     </nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Langue / Language">
+        <button type="button" data-set-lang="fr" aria-pressed="true">FR</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn--yellow btn--small" href="mailto:contact@afrogroovers.com?subject=Inscription%20newsletter&amp;body=Bonjour%2C%20je%20veux%20recevoir%20les%20prochaines%20dates%20AfroGroovers."><span lang="fr">Rejoindre la liste</span><span lang="en">Join the list</span></a>
+      <button class="burger" type="button" aria-label="Menu" aria-controls="main-nav" aria-expanded="false">
+        <svg width="20" height="14" viewBox="0 0 20 14" aria-hidden="true"><path d="M1 1h18M1 7h18M1 13h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 
-<main>
-  <div class="hero">
-    <div class="wrap">
-      <div>
-        <p class="eyebrow">Association loi 1901 · Clamart (92)</p>
-        <h1>Faire vibrer les cultures <em>afro</em> & diasporiques.</h1>
-        <p class="lead">Afro Groovers organise des événements culturels et festifs autour des musiques afrobeats, afro-urbaines et diasporiques, et crée des espaces de rencontre entre artistes, créatifs, professionnels et passionnés.</p>
-        <a class="btn" href="mailto:contact@afrogroovers.com">Nous écrire</a>
-        <a class="btn ghost" href="#mission">Notre mission</a>
-      </div>
-      <div class="logo-box">
-        <img src="logo.png" alt="Logo AFRO GROOVERS" width="440" height="640">
-      </div>
+<main id="main">
+<!-- HERO: video behind the title. Wide video on desktop, vertical on phones (js/modules/hero-video.js) -->
+<section class="hero" aria-label="AfroGroovers">
+  <video class="hero__media" muted loop playsinline preload="metadata" aria-hidden="true"
+    poster="assets/video/hero-wide-poster.jpg"
+    data-src-wide="assets/video/hero-wide.mp4" data-src-tall="assets/video/hero-tall.mp4"
+    data-poster-wide="assets/video/hero-wide-poster.jpg" data-poster-tall="assets/video/hero-tall-poster.jpg"></video>
+  <div class="hero__tint"></div><div class="hero__texture"></div><div class="hero__rays"></div>
+  <div class="hero__content">
+    <p class="label">AfroGroovers <span lang="fr">présente</span><span lang="en">presents</span> · Paris</p>
+    <h1 class="title title--xl">GOOD TIMES</h1>
+    <p lang="fr" class="hand">tous les mois, à Paris</p><p lang="en" class="hand">every month, in Paris</p>
+    <p class="label label--l">Afrobeats · Amapiano · Coupé-décalé · Highlife · Fuji</p>
+    <div class="row row--center mt-m">
+      <a class="btn btn--yellow" href="gallery/"><span lang="fr">Voir l'ambiance</span><span lang="en">See the vibe</span></a>
+      <a class="btn btn--outline" href="mailto:contact@afrogroovers.com?subject=Inscription%20newsletter&amp;body=Bonjour%2C%20je%20veux%20recevoir%20les%20prochaines%20dates%20AfroGroovers."><span lang="fr">Rejoindre la liste</span><span lang="en">Join the list</span></a>
     </div>
   </div>
+  <div class="hero__foot">
+    <button class="video-toggle" type="button" aria-pressed="false"><span lang="fr">❚❚ PAUSE VIDÉO</span><span lang="en">❚❚ PAUSE VIDEO</span></button>
+    <span class="label"><span lang="fr">Défiler ↓</span><span lang="en">Scroll ↓</span></span>
+  </div>
+</section>
 
-  <section id="mission">
-    <div class="wrap two">
-      <div>
-        <h2>Notre mission</h2>
-        <p class="body"><strong style="color:var(--cream)">AFRO GROOVERS a pour mission de promouvoir et de faire rayonner les musiques et cultures africaines, afro-urbaines et diasporiques.</strong> Pour cela, l'association organise, produit et promeut des événements et contenus culturels, artistiques et festifs, et favorise les rencontres, échanges et collaborations entre artistes, créatifs, professionnels et passionnés.</p>
-        <p class="body">Association à but non lucratif (loi 1901), déclarée à la sous-préfecture d'Antony le 10 juin 2026 et publiée au Journal officiel des associations le 23 juin 2026.</p>
-      </div>
-      <div lang="en">
-        <h2>Our mission</h2>
-        <p class="body"><strong style="color:var(--cream)">AFRO GROOVERS' mission is to promote and celebrate African, Afro-urban and diaspora music and cultures.</strong> To do so, the association organizes, produces and promotes cultural, artistic and festive events and content, and creates opportunities for artists, creatives, professionals and enthusiasts to meet, exchange and collaborate.</p>
-        <p class="body">AFRO GROOVERS is a French nonprofit association (loi 1901), registered with the Sous-préfecture d'Antony on 10 June 2026 and published in the Journal officiel des associations on 23 June 2026.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="activites">
-    <div class="wrap">
-      <h2>Nos programmes · Our programs</h2>
-      <div class="grid">
-        <div class="card">
-          <h3>Événements & soirées</h3>
-          <p>Soirées, dîners, pique-niques, concerts, showcases et expériences immersives autour des sons afrobeats et afro-urbains.</p>
-          <p lang="en" style="margin-top:10px"><em>Cultural events: parties, dinners, picnics, concerts, showcases and immersive experiences around Afrobeats and Afro-urban music.</em></p>
+<!-- EVENTS: update before/after each night. "Coming up" = next date, "Last time" = previous one -->
+<section class="section" id="events">
+  <div class="container">
+    <div class="section-head"><div class="section-head__left"><h2 class="title title--m"><span lang="fr">NOS SOIRÉES</span><span lang="en">OUR EVENTS</span></h2><span lang="fr" class="hand">à noter !</span><span lang="en" class="hand">save the date!</span></div></div>
+    <div class="grid grid--2-1">
+      <article class="event-next">
+        <div class="event-next__date" aria-hidden="true">
+          <p class="label"><span lang="fr">SAM.</span><span lang="en">SAT</span></p><p class="event-next__day">13</p><p class="label"><span lang="fr">FÉV. 2027</span><span lang="en">FEB 2027</span></p>
         </div>
-        <div class="card">
-          <h3>Rencontres & réseau</h3>
-          <p>Des moments pour connecter artistes, créatifs, professionnels et passionnés des cultures africaines et afro-descendantes.</p>
-          <p lang="en" style="margin-top:10px"><em>Community and networking: bringing together artists, creatives, professionals and enthusiasts of African and Afro-descendant cultures.</em></p>
+        <div class="stack">
+          <div class="row"><span class="badge label"><span lang="fr">À venir</span><span lang="en">Coming up</span></span><span class="countdown" data-countdown="2027-02-13"><span lang="fr"></span><span lang="en"></span></span></div>
+          <h3 class="event-next__title"><span lang="fr">JOYEUX 1ER ANNIVERSAIRE, AFROGROOVERS</span><span lang="en">HAPPY 1ST BIRTHDAY, AFROGROOVERS</span></h3>
+          <p><span lang="fr">Samedi 13 février 2027 · Central Chapelle, Paris 18e · Horaires bientôt.</span><span lang="en">Saturday 13 February 2027 · Central Chapelle, Paris 18e · Times soon.</span></p>
+          <p><span lang="fr">Un an de bons moments : on fête ça avec vous.</span><span lang="en">One year of good times: let's celebrate together.</span></p>
+          <!-- TODO: replace with the event's Shotgun link when it is live -->
+          <a class="btn btn--dark self-start" href="https://shotgun.live/fr/venues/afrogroovers"><span lang="fr">Billets sur Shotgun</span><span lang="en">Tickets on Shotgun</span></a>
         </div>
-        <div class="card">
-          <h3>Contenus créatifs</h3>
-          <p>Création et diffusion de contenus audiovisuels, graphiques et numériques autour de nos événements et projets.</p>
-          <p lang="en" style="margin-top:10px"><em>Creative content: producing and sharing video, graphic and digital content about our events and projects.</em></p>
-        </div>
-      </div>
+      </article>
+      <article class="event-last">
+        <span class="badge label"><span lang="fr">La dernière</span><span lang="en">Last time</span></span>
+        <img src="assets/img/posters/groovers-2000-2026-11-13-800.jpg" srcset="assets/img/posters/groovers-2000-2026-11-13-800.jpg 800w, assets/img/posters/groovers-2000-2026-11-13-1600.jpg 1600w" sizes="(max-width: 900px) 100vw, 400px" alt="Affiche Groovers 2000 / Groovers 2000 poster" loading="lazy">
+        <strong class="fs-20">Groovers 2000</strong>
+        <span class="text-soft"><span lang="fr">13 nov. 2026 · Central Chapelle</span><span lang="en">13 Nov 2026 · Central Chapelle</span></span>
+        <a class="text-link" href="gallery/"><span lang="fr">Voir les photos →</span><span lang="en">See the photos →</span></a>
+      </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="association">
-    <div class="wrap">
-      <h2>Informations officielles · Official details</h2>
-      <dl class="facts">
-        <dt>Nom légal · Legal name</dt><dd>AFRO GROOVERS</dd>
-        <dt>Forme · Legal form</dt><dd>Association déclarée loi 1901 (French nonprofit association)</dd>
-        <dt>N° RNA · Charity ID</dt><dd>W921011980</dd>
-        <dt>SIREN</dt><dd>107 616 062</dd>
-        <dt>Déclaration · Registered</dt><dd>10 juin 2026, Sous-préfecture d'Antony (Hauts-de-Seine)</dd>
-        <dt>Siège social · Registered address</dt><dd>10 cour du Sud, 92140 Clamart, France</dd>
-        <dt>Contact</dt><dd><a href="mailto:contact@afrogroovers.com">contact@afrogroovers.com</a></dd>
-        <dt>Site officiel · Official website</dt><dd>afrogroovers.com</dd>
-      </dl>
-    </div>
-  </section>
+<!-- KINDS OF NIGHTS -->
+<section class="section--tight">
+  <div class="container grid grid--3"><article class="night"><h3 class="night__name">SIP &amp; GROOVE</h3><p><span lang="fr">Notre soirée régulière, environ une fois par mois.</span><span lang="en">Our regular night, about once a month.</span></p></article><article class="night"><h3 class="night__name">OUTSIDE · L'ÉTÉ</h3><p><span lang="fr">En plein air, jusqu'à deux fois par mois.</span><span lang="en">Open-air editions, up to twice a month.</span></p></article><article class="night"><h3 class="night__name">FÊTE DE LA MUSIQUE</h3><p><span lang="fr">Chaque année, le 21 juin.</span><span lang="en">Every year on 21 June.</span></p></article></div>
+</section>
 
-  <section id="contact">
-    <div class="wrap">
-      <h2>Contact</h2>
-      <p class="body">Partenariats, lieux, artistes, presse ou simple envie de nous rejoindre : écrivez-nous.</p>
-      <a class="contact-mail" href="mailto:contact@afrogroovers.com">contact@afrogroovers.com</a>
+<!-- NUMBERS -->
+<section class="band mt-l" aria-label="En chiffres / In numbers">
+  <div class="container numbers">
+    <div><p class="numbers__value">300–1000</p><p class="label"><span lang="fr">Invités par soirée</span><span lang="en">Guests per night</span></p></div>
+    <div><p class="numbers__value">3</p><p class="label"><span lang="fr">DJs par soirée</span><span lang="en">DJs per night</span></p></div>
+    <div><p class="numbers__value">3</p><p class="label"><span lang="fr">Lieux partenaires</span><span lang="en">Partner venues</span></p></div>
+    <div><p class="numbers__value">1</p><p class="label"><span lang="fr">An de soirées</span><span lang="en">Year of nights</span></p></div>
+  </div>
+</section>
+
+<!-- THE VIBE: 4 tiles, links to the gallery -->
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2 class="title title--m"><span lang="fr">L'AMBIANCE</span><span lang="en">THE VIBE</span></h2><a class="text-link label" href="gallery/"><span lang="fr">Ouvrir le mur →</span><span lang="en">Open the vibe wall →</span></a></div>
+    <div class="vibe-strip">
+      <img src="assets/img/posters/summer-last-dance-2026-09-04-800.jpg" srcset="assets/img/posters/summer-last-dance-2026-09-04-800.jpg 800w, assets/img/posters/summer-last-dance-2026-09-04-1600.jpg 1600w" sizes="(max-width: 700px) 50vw, 25vw" alt="Affiche Summer Last Dance" loading="lazy">
+      <video data-clip muted loop playsinline preload="none" poster="assets/video/clips/clip-outside-1.jpg" src="assets/video/clips/clip-outside-1.mp4" aria-label="Clip AfroGroovers Outside"></video>
+      <img src="assets/img/sip-and-groove/dance-2-800.jpg" srcset="assets/img/sip-and-groove/dance-2-800.jpg 800w, assets/img/sip-and-groove/dance-2-1600.jpg 1600w" sizes="(max-width: 700px) 50vw, 25vw" alt="Une invitée danse au Sip &amp; Groove / A guest dancing at Sip &amp; Groove" loading="lazy">
+      <video data-clip muted loop playsinline preload="none" poster="assets/video/clips/clip-fdlm-1.jpg" src="assets/video/clips/clip-fdlm-1.mp4" aria-label="Clip Groovers FDLM Rave"></video>
     </div>
-  </section>
+  </div>
+</section>
+
+<!-- NEWSLETTER (mailto for now – see README "Forms") -->
+<section class="section pt-0">
+  <div class="container">
+    <div class="cta-box">
+      <div><h2 class="title title--s"><span lang="fr">NE RATEZ AUCUNE SOIRÉE</span><span lang="en">NEVER MISS A NIGHT</span></h2><p class="text-soft mt-s"><span lang="fr">Les prochaines dates et les billets early-bird, en premier.</span><span lang="en">Next dates and early-bird tickets, first.</span></p></div>
+      <a class="btn btn--yellow" href="mailto:contact@afrogroovers.com?subject=Inscription%20newsletter&amp;body=Bonjour%2C%20je%20veux%20recevoir%20les%20prochaines%20dates%20AfroGroovers."><span lang="fr">Rejoindre la liste</span><span lang="en">Join the list</span></a>
+    </div>
+  </div>
+</section>
+
 </main>
-
-<footer>
-  <div class="wrap">
-    <h4>Mentions légales</h4>
-    <p>Éditeur : AFRO GROOVERS, association loi 1901 — RNA W921011980 — SIREN 107 616 062 — 10 cour du Sud, 92140 Clamart, France — contact@afrogroovers.com</p>
-    <p>Directeur de la publication : le président de l'association.</p>
-    <p>Hébergement : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
-    <p>© 2026 AFRO GROOVERS</p>
+<!-- FOOTER: keep the official details (RNA…) – Google for Nonprofits checks them -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="site-footer__col"><img src="assets/img/brand/logo-yellow.png" alt="AfroGroovers" width="194" height="300"><span class="hand hand--footer">good times, every month</span></div>
+    <div class="site-footer__col"><p class="label">Menu</p><a href="gallery/"><span lang="fr">Galerie</span><span lang="en">Gallery</span></a><a href="about/"><span lang="fr">À propos</span><span lang="en">About</span></a><a href="partners/"><span lang="fr">Partenaires</span><span lang="en">Partners</span></a><a href="contact/"><span lang="fr">Contact</span><span lang="en">Contact</span></a></div>
+    <div class="site-footer__col"><p class="label"><span lang="fr">Suivez-nous</span><span lang="en">Follow us</span></p><a href="https://www.instagram.com/afrogroovers/">Instagram @afrogroovers</a><a href="https://www.tiktok.com/@afrogroovers">TikTok @afrogroovers</a><a href="https://shotgun.live/fr/venues/afrogroovers">Shotgun</a></div>
+    <div class="site-footer__col"><p class="label">Contact</p><a href="mailto:contact@afrogroovers.com">contact@afrogroovers.com</a><a href="mailto:booking@afrogroovers.com">booking@afrogroovers.com</a></div>
   </div>
+  <div class="container site-footer__legal">AFRO GROOVERS · <span lang="fr">Association loi 1901</span><span lang="en">Nonprofit association (loi 1901)</span> · RNA W921011980 · SIREN 107 616 062 · 10 cour du Sud, 92140 Clamart · <a href="mentions-legales/"><span lang="fr">Mentions légales</span><span lang="en">Legal notice</span></a> · © 2026</div>
 </footer>
 
 </body>

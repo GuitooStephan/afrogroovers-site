@@ -1,0 +1,8 @@
+/* VENUES & ARTISTS – partner page */
+.venue { background: var(--white); color: var(--dark); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; gap: 8px; }
+.venue:nth-child(odd) { transform: rotate(-1.2deg); }
+.venue:nth-child(even) { transform: rotate(1deg); }
+.venue__logo { height: 110px; border-radius: 18px; background: #f1efe4; display: flex; align-items: center; justify-content: center; text-align: center;
+               font-family: var(--font-title); font-size: 34px; line-height: .9; color: var(--green); padding: 10px; }
+.venue__name { font-size: 22px; font-weight: 800; }
+.artist { font-family: var(--font-title); font-size: clamp(28px, 3.4vw, 40px); padding: 8px 24px; border: 3px solid var(--white); border-radius: 999px; }

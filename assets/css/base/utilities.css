@@ -1,0 +1,30 @@
+/* =========================================================
+   UTILITIES – small helpers you can add to any element.
+   ========================================================= */
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.text-center { text-align: center; }
+.text-dark { color: var(--dark); }
+.text-soft { color: var(--grey); }
+.mt-s { margin-top: 10px; } .mt-m { margin-top: 24px; } .mt-l { margin-top: 40px; }
+.stack { display: flex; flex-direction: column; gap: 14px; }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.row--center { justify-content: center; }
+.row--between { justify-content: space-between; }
+.nowrap { white-space: nowrap; }
+
+/* Language switch: only the active language is shown.
+   Write both versions side by side: <span lang="fr">…</span><span lang="en">…</span> */
+html[data-lang="fr"] body [lang="en"],
+html[data-lang="en"] body [lang="fr"] { display: none !important; }
+
+/* Small one-off helpers (instead of inline styles) */
+.self-start { align-self: flex-start; }
+.pt-0 { padding-top: 0; }
+.pb-m { padding-bottom: clamp(40px, 5vw, 56px); }
+.pb-s { padding-bottom: 16px; }
+.ratio-4-5 { aspect-ratio: 4 / 5; }
+.text-yellow { color: var(--yellow); }
+.fs-20 { font-size: 20px; }
+.narrow { max-width: 860px; }
+.hand--footer { font-size: 26px; color: var(--white); }
+.label--l { font-size: clamp(14px, 1.6vw, 20px); }

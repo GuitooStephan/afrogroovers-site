@@ -1,0 +1,34 @@
+/* =========================================================
+   VARIABLES – colours, fonts, sizes used everywhere.
+   Change a value here and it changes on every page.
+   ========================================================= */
+:root {
+  /* Brand palette (from Afrogroovers-colors.pdf) */
+  --green: #2D764A;      /* main colour, page background */
+  --yellow: #FBB02D;     /* titles, main buttons */
+  --coral: #E06952;      /* shadows and accents */
+  --dark: #1E212B;       /* footer, dark cards */
+  --white: #FFFFFC;      /* off-white text and cards */
+  --grey: #cfd3cc;       /* soft text on dark */
+
+  /* Fonts.
+     Titles: Kenyan Coffee is NOT loaded yet (its free licence does not
+     cover websites). Bebas Neue (Google Fonts) stands in for it.
+     If you buy the web licence, drop the files in assets/fonts/ and
+     uncomment the @font-face in base/typography.css – nothing else changes. */
+  --font-title: 'Kenyan Coffee', 'Bebas Neue', Impact, 'Arial Narrow', sans-serif;
+  --font-body: 'League Spartan', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-label: 'Fjalla One', 'Arial Narrow', sans-serif;
+  --font-hand: 'Caveat', 'Comic Sans MS', cursive;
+
+  /* Layout */
+  --max: 1280px;                       /* widest content */
+  --pad: clamp(20px, 4vw, 48px);       /* side padding */
+  --gap: clamp(14px, 2vw, 28px);
+  --radius: 28px;                      /* big rounded cards */
+  --radius-s: 6px;                     /* poster-like sharp cards */
+  --header-h: 92px;
+
+  /* Texture: the mask pattern from the posters */
+  --texture: url('../../img/brand/texture-masks.jpg');
+}

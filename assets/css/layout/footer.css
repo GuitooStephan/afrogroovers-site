@@ -1,0 +1,14 @@
+/* =========================================================
+   FOOTER – logo, menu, socials, contact and the official details
+   (RNA etc. must stay: Google for Nonprofits checked them).
+   ========================================================= */
+.site-footer { background: var(--dark); color: var(--grey); font-size: 15px; }
+.site-footer__grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr 1.4fr; gap: 32px; padding-block: 48px; }
+.site-footer img { height: 72px; width: auto; align-self: flex-start; }
+.site-footer a { color: var(--grey); text-decoration: none; }
+.site-footer a:hover { color: var(--yellow); }
+.site-footer__col { display: flex; flex-direction: column; gap: 8px; }
+.site-footer__col .label { color: var(--yellow); }
+.site-footer__legal { border-top: 1px solid rgba(255,255,252,.12); padding-block: 18px; font-size: 13px; }
+@media (max-width: 900px) { .site-footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .site-footer__grid { grid-template-columns: minmax(0, 1fr); } }

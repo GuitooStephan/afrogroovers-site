@@ -1,0 +1,26 @@
+/* =========================================================
+   GALLERY – the vibe wall (masonry columns), filters, clips,
+   and the full-screen viewer (lightbox).
+   ========================================================= */
+.wall { columns: 4 240px; column-gap: 14px; }
+.wall__item { break-inside: avoid; margin-bottom: 14px; position: relative; border-radius: 18px; overflow: hidden; background: var(--dark); }
+.wall__item button { display: block; width: 100%; padding: 0; border: 0; background: none; }
+.wall__item img, .wall__item video { width: 100%; height: auto; }
+.wall__item[hidden] { display: none; }
+.wall__tag { position: absolute; left: 10px; bottom: 10px; background: var(--dark); color: var(--yellow); padding: 4px 10px; border-radius: 999px; font-size: 13px; pointer-events: none; }
+
+/* Home preview: 4 tiles */
+.vibe-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.vibe-strip > * { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--radius-s); }
+.vibe-strip > :nth-child(odd) { transform: rotate(-2deg); }
+.vibe-strip > :nth-child(even) { transform: rotate(2deg); }
+@media (max-width: 700px) { .vibe-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Lightbox */
+.lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(14,15,18,.94); display: none; align-items: center; justify-content: center; padding: 60px 16px; }
+.lightbox.is-open { display: flex; }
+.lightbox img, .lightbox video { max-height: 100%; max-width: 100%; width: auto; border-radius: 12px; }
+.lightbox__btn { position: absolute; width: 48px; height: 48px; border-radius: 999px; border: 2px solid var(--white); background: var(--dark); color: var(--white); font-size: 22px; }
+.lightbox__close { top: 14px; right: 14px; }
+.lightbox__prev { left: 14px; top: 50%; }
+.lightbox__next { right: 14px; top: 50%; }

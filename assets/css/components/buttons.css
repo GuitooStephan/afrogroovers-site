@@ -1,0 +1,17 @@
+/* =========================================================
+   BUTTONS – round "pill" buttons, at least 44px tall for thumbs.
+   .btn--yellow main action · .btn--dark · .btn--outline (on green)
+   ========================================================= */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 0 26px;
+       border-radius: 999px; font-weight: 800; font-size: 16px; text-decoration: none; border: 2px solid transparent; text-align: center; }
+.btn--yellow { background: var(--yellow); color: var(--dark); box-shadow: 4px 4px 0 var(--coral); }
+.btn--yellow:hover { transform: translate(1px, 1px); box-shadow: 3px 3px 0 var(--coral); }
+.btn--dark { background: var(--dark); color: var(--white); }
+.btn--outline { border-color: var(--white); color: var(--white); background: transparent; }
+.btn--outline-dark { border-color: var(--dark); color: var(--dark); background: transparent; }
+.btn--small { min-height: 44px; padding: 0 20px; font-size: 15px; }
+.btn:focus-visible, a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+.text-link { font-weight: 800; color: var(--yellow); text-decoration: none; }
+.text-link:hover { text-decoration: underline; }
+.chip { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid var(--white); background: transparent; font-weight: 600; }
+.chip[aria-pressed="true"] { background: var(--yellow); border-color: var(--yellow); color: var(--dark); }

@@ -1,0 +1,43 @@
+/* =========================================================
+   TYPOGRAPHY – text styles.
+   ========================================================= */
+
+/* Uncomment when you have the Kenyan Coffee WEB licence and files:
+@font-face {
+  font-family: 'Kenyan Coffee';
+  src: url('../../fonts/kenyan-coffee-bold.woff2') format('woff2');
+  font-weight: 700; font-display: swap;
+}
+*/
+
+body {
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--white);
+  background: var(--green) var(--texture) repeat;
+  background-size: 220px auto;
+}
+
+/* Big poster titles: yellow with a coral shadow */
+.title {
+  font-family: var(--font-title);
+  font-weight: 700;
+  color: var(--yellow);
+  text-shadow: 5px 5px 0 var(--coral);
+  line-height: .9;
+  letter-spacing: .01em;
+  text-wrap: balance;
+}
+.title--xl { font-size: clamp(88px, 17vw, 220px); }
+.title--l  { font-size: clamp(64px, 10vw, 140px); }
+.title--m  { font-size: clamp(48px, 7vw, 88px); }
+.title--s  { font-size: clamp(40px, 5vw, 64px); text-shadow: 4px 4px 0 var(--coral); }
+
+/* Small uppercase labels */
+.label { font-family: var(--font-label); text-transform: uppercase; letter-spacing: .12em; font-size: 14px; }
+
+/* Handwritten touches */
+.hand { font-family: var(--font-hand); font-weight: 700; font-size: clamp(28px, 3.4vw, 46px); line-height: 1.1; }
+
+.lead { font-size: clamp(17px, 1.6vw, 19px); line-height: 1.55; max-width: 62ch; }
