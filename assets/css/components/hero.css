@@ -1,14 +1,13 @@
 /* =========================================================
    HERO – full-screen video behind "GOOD TIMES".
-   A green tint + mask texture + sun rays keep the poster look
-   and keep the yellow text readable over any frame.
+   A light dark shade keeps the text readable while the video shows through.
    ========================================================= */
 .hero { position: relative; min-height: 100svh; display: flex; flex-direction: column; overflow: hidden; }
-.hero__media, .hero__tint, .hero__texture, .hero__rays { position: absolute; inset: 0; }
+.hero__media, .hero__tint { position: absolute; inset: 0; }
 .hero__media { width: 100%; height: 100%; object-fit: cover; }
-.hero__tint { background: rgba(30, 60, 40, .55); }
-.hero__texture { background: var(--texture); background-size: 220px auto; opacity: .3; }
-.hero__rays { background: repeating-conic-gradient(from 0deg at 50% 100%, rgba(251,176,45,.16) 0deg 6deg, transparent 6deg 14deg); }
+/* A light shade only: darker at the top (menu) and bottom (buttons), the video stays visible in the middle */
+.hero__tint { background: linear-gradient(180deg, rgba(14,15,18,.5) 0%, rgba(14,15,18,.15) 35%, rgba(14,15,18,.2) 60%, rgba(14,15,18,.6) 100%); }
+.hero .title, .hero .hand, .hero .label { filter: drop-shadow(0 2px 12px rgba(0,0,0,.45)); }
 .hero__content { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
                  text-align: center; gap: 10px; padding: calc(var(--header-h) + 20px) var(--pad) 40px; }
 .hero__foot { position: relative; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 0 var(--pad) 24px; max-width: var(--max); width: 100%; margin-inline: auto; }

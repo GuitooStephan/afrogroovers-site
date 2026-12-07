@@ -9,12 +9,14 @@
 .wall__item[hidden] { display: none; }
 .wall__tag { position: absolute; left: 10px; bottom: 10px; background: var(--dark); color: var(--yellow); padding: 4px 10px; border-radius: 999px; font-size: 13px; pointer-events: none; }
 
-/* Home preview: 4 tiles */
-.vibe-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
-.vibe-strip > * { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--radius-s); }
-.vibe-strip > :nth-child(odd) { transform: rotate(-2deg); }
-.vibe-strip > :nth-child(even) { transform: rotate(2deg); }
-@media (max-width: 700px) { .vibe-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* Home preview: 4 photos/clips as tilted "stickers" with a white frame (direction C) */
+.vibe-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; align-items: start; }
+.vibe-strip > * { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 22px; box-shadow: 0 0 0 6px var(--white), 0 0 0 9px var(--dark); }
+.vibe-strip > :nth-child(1) { transform: rotate(-3deg); }
+.vibe-strip > :nth-child(2) { transform: rotate(2deg); margin-top: 40px; }
+.vibe-strip > :nth-child(3) { transform: rotate(-1deg); }
+.vibe-strip > :nth-child(4) { transform: rotate(3deg); margin-top: 30px; }
+@media (max-width: 700px) { .vibe-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; } }
 
 /* Lightbox */
 .lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(14,15,18,.94); display: none; align-items: center; justify-content: center; padding: 60px 16px; }
