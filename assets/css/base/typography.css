@@ -2,13 +2,18 @@
    TYPOGRAPHY – text styles.
    ========================================================= */
 
-/* Uncomment when you have the Kenyan Coffee WEB licence and files:
+/* Kenyan Coffee, self-hosted from assets/fonts/ (converted to .woff2).
+   Bebas Neue (Google Fonts) stays as the fallback in variables.css. */
 @font-face {
   font-family: 'Kenyan Coffee';
   src: url('../../fonts/kenyan-coffee-bold.woff2') format('woff2');
-  font-weight: 700; font-display: swap;
+  font-weight: 700; font-style: normal; font-display: swap;
 }
-*/
+@font-face {
+  font-family: 'Kenyan Coffee';
+  src: url('../../fonts/kenyan-coffee-regular.woff2') format('woff2');
+  font-weight: 400; font-style: normal; font-display: swap;
+}
 
 body {
   font-family: var(--font-body);

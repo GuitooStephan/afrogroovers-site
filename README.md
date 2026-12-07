@@ -110,13 +110,11 @@ All colours and fonts are in `assets/css/base/variables.css`:
 green `#2D764A` (main), yellow `#FBB02D`, coral `#E06952`, dark `#1E212B`,
 off-white `#FFFFFC`.
 
-**Kenyan Coffee:** the free licence does not allow using the font file on a
-website, so titles use **Bebas Neue** (Google Fonts) for now. When you have
-the web licence:
-1. put the `.woff2` files in `assets/fonts/`,
-2. uncomment the `@font-face` block at the top of `assets/css/base/typography.css`
-   (check the file name matches).
-Titles switch to Kenyan Coffee everywhere; Bebas Neue stays as the fallback.
+**Titles:** Kenyan Coffee, served from `assets/fonts/` as `.woff2` files
+(`kenyan-coffee-bold.woff2`, `kenyan-coffee-regular.woff2`), declared at the top
+of `assets/css/base/typography.css`. Bebas Neue (Google Fonts) is the fallback
+while the font loads or if it fails. Only the `.woff2` files are needed on the
+site; keep the original `.otf` files out of the repo.
 
 ## 5. Forms (closed for now → email links)
 
@@ -134,7 +132,6 @@ the visitor's email app; swap them for a real form later:
 - [ ] 13 February 2027 (1-year anniversary): start/end time and the event's Shotgun link
       (the button points to the Shotgun venue page for now)
 - [ ] Auber Garden logo file
-- [ ] Kenyan Coffee web licence (see section 4)
 - [ ] More photos for other events (Sip & Groove, Outside, Fête de la Musique use
       frames taken from the videos, 720 px wide – replace with real photos when you have them)
 
